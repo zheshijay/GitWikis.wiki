@@ -1,12 +1,16 @@
-Welcome to the GitWikis wiki!
-1. Undo your commit but leave your files.
+Welcome to my Git wiki!
+
+### 1. Undo your commit but leave your files.
 Scenarios: Your last commit has sensitive data like password, secret and connection strings.
 
 **git reset --soft HEAD~1**
 
-2. Modify the last commit message
-last commit message:
-git commit -m "Add Redis to ABCD service"
+### 2. Modify the last commit message
 
-Modify the last message:
-git commit --amend -m "Add Redis to AB service"
+Assume you have this message in your last commit:
+
+**git commit -m "Add Redis to ABCD service"1**
+
+You can use -amend to modify the message:
+
+**git commit --amend -m "Add Redis to AB service"**
