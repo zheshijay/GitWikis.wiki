@@ -5,7 +5,12 @@ Scenarios: Your last commit has sensitive data like password, secret and connect
 
 `git reset --soft HEAD~1`
 
-### 2. Modify the last commit message
+### 2. Git rebase
+
+rebase your current branch (merge latest code from master into your branch)
+`git rebase master`
+
+### 3. Modify the last commit message
 
 Assume you have this message in your last commit:
 
